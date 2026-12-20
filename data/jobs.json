@@ -1,0 +1,5102 @@
+[
+ {
+  "id": 0,
+  "title": "Data Analyst",
+  "company": "Nova Labs",
+  "industry": "edtech",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 19.0,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Nova Labs is an edtech company hiring a senior Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 1,
+  "title": "Data Scientist",
+  "company": "Nova Labs",
+  "industry": "logistics",
+  "location": "Mumbai",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 6.9,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Nova Labs is a logistics company hiring a junior Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 2,
+  "title": "Data Scientist",
+  "company": "Nova Labs",
+  "industry": "logistics",
+  "location": "Pune",
+  "work_mode": "onsite",
+  "seniority": "senior",
+  "salary_lpa": 29.7,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Nova Labs is a logistics company hiring a senior Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 3,
+  "title": "Data Scientist",
+  "company": "Orbit Labs",
+  "industry": "adtech",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 15.9,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Orbit Labs is an adtech company hiring an intern Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 4,
+  "title": "Machine Learning Engineer",
+  "company": "Blue Works",
+  "industry": "logistics",
+  "location": "Delhi",
+  "work_mode": "onsite",
+  "seniority": "intern",
+  "salary_lpa": 11.4,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Blue Works is a logistics company hiring an intern Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 5,
+  "title": "Frontend Developer",
+  "company": "Zen Labs",
+  "industry": "ecommerce",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 29.4,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Zen Labs is an ecommerce company hiring a mid Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 6,
+  "title": "Backend Developer",
+  "company": "Quanta Tech",
+  "industry": "logistics",
+  "location": "Delhi",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 18.8,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Quanta Tech is a logistics company hiring a senior Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 7,
+  "title": "Machine Learning Engineer",
+  "company": "Zen Works",
+  "industry": "edtech",
+  "location": "Delhi",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 39.9,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Zen Works is an edtech company hiring a junior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 8,
+  "title": "DevOps Engineer",
+  "company": "Blue Labs",
+  "industry": "defence",
+  "location": "Bangalore",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 21.1,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Blue Labs is a defence company hiring a mid DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 9,
+  "title": "Product Manager",
+  "company": "Vertex Tech",
+  "industry": "crypto",
+  "location": "Bangalore",
+  "work_mode": "onsite",
+  "seniority": "junior",
+  "salary_lpa": 7.2,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Vertex Tech is a crypto company hiring a junior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 10,
+  "title": "Frontend Developer",
+  "company": "Quanta Tech",
+  "industry": "crypto",
+  "location": "Delhi",
+  "work_mode": "hybrid",
+  "seniority": "mid",
+  "salary_lpa": 6.8,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Quanta Tech is a crypto company hiring a mid Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 11,
+  "title": "Data Scientist",
+  "company": "Zen Labs",
+  "industry": "gambling",
+  "location": "Hyderabad",
+  "work_mode": "onsite",
+  "seniority": "senior",
+  "salary_lpa": 27.7,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Zen Labs is a gambling company hiring a senior Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 12,
+  "title": "DevOps Engineer",
+  "company": "Lumen Works",
+  "industry": "defence",
+  "location": "Bangalore",
+  "work_mode": "hybrid",
+  "seniority": "mid",
+  "salary_lpa": 18.6,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Lumen Works is a defence company hiring a mid DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 13,
+  "title": "Frontend Developer",
+  "company": "Nova Systems",
+  "industry": "healthtech",
+  "location": "Hyderabad",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 34.3,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Nova Systems is a healthtech company hiring a senior Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 14,
+  "title": "Backend Developer",
+  "company": "Zen Systems",
+  "industry": "adtech",
+  "location": "Mumbai",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 26.5,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Zen Systems is an adtech company hiring a senior Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 15,
+  "title": "Machine Learning Engineer",
+  "company": "Lumen Works",
+  "industry": "adtech",
+  "location": "Mumbai",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 10.2,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Lumen Works is an adtech company hiring a mid Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 16,
+  "title": "Machine Learning Engineer",
+  "company": "Orbit Labs",
+  "industry": "edtech",
+  "location": "Mumbai",
+  "work_mode": "onsite",
+  "seniority": "junior",
+  "salary_lpa": 11.5,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Orbit Labs is an edtech company hiring a junior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 17,
+  "title": "Data Analyst",
+  "company": "Lumen Works",
+  "industry": "fintech",
+  "location": "Delhi",
+  "work_mode": "onsite",
+  "seniority": "junior",
+  "salary_lpa": 17.1,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Lumen Works is a fintech company hiring a junior Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 18,
+  "title": "Machine Learning Engineer",
+  "company": "Vertex Tech",
+  "industry": "logistics",
+  "location": "Mumbai",
+  "work_mode": "hybrid",
+  "seniority": "intern",
+  "salary_lpa": 20.2,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Vertex Tech is a logistics company hiring an intern Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 19,
+  "title": "Backend Developer",
+  "company": "Orbit Labs",
+  "industry": "adtech",
+  "location": "Pune",
+  "work_mode": "hybrid",
+  "seniority": "intern",
+  "salary_lpa": 10.7,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Orbit Labs is an adtech company hiring an intern Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 20,
+  "title": "Data Analyst",
+  "company": "Nova Systems",
+  "industry": "fintech",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 42.9,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Nova Systems is a fintech company hiring an intern Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 21,
+  "title": "Frontend Developer",
+  "company": "Orbit Tech",
+  "industry": "fintech",
+  "location": "Pune",
+  "work_mode": "onsite",
+  "seniority": "intern",
+  "salary_lpa": 14.3,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Orbit Tech is a fintech company hiring an intern Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 22,
+  "title": "Data Analyst",
+  "company": "Zen Labs",
+  "industry": "crypto",
+  "location": "Mumbai",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 23.7,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Zen Labs is a crypto company hiring a senior Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 23,
+  "title": "Data Analyst",
+  "company": "Zen Works",
+  "industry": "healthtech",
+  "location": "Hyderabad",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 38.0,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Zen Works is a healthtech company hiring a junior Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 24,
+  "title": "Machine Learning Engineer",
+  "company": "Orbit Works",
+  "industry": "logistics",
+  "location": "Pune",
+  "work_mode": "onsite",
+  "seniority": "intern",
+  "salary_lpa": 26.3,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Orbit Works is a logistics company hiring an intern Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 25,
+  "title": "Data Scientist",
+  "company": "Zen Works",
+  "industry": "logistics",
+  "location": "Delhi",
+  "work_mode": "hybrid",
+  "seniority": "mid",
+  "salary_lpa": 41.2,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Zen Works is a logistics company hiring a mid Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 26,
+  "title": "Data Analyst",
+  "company": "Orbit Systems",
+  "industry": "ecommerce",
+  "location": "Pune",
+  "work_mode": "hybrid",
+  "seniority": "mid",
+  "salary_lpa": 34.3,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Orbit Systems is an ecommerce company hiring a mid Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 27,
+  "title": "Machine Learning Engineer",
+  "company": "Quanta Labs",
+  "industry": "ecommerce",
+  "location": "Bangalore",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 23.4,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Quanta Labs is an ecommerce company hiring a senior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 28,
+  "title": "Machine Learning Engineer",
+  "company": "Quanta Works",
+  "industry": "crypto",
+  "location": "Bangalore",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 8.2,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Quanta Works is a crypto company hiring a senior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 29,
+  "title": "Backend Developer",
+  "company": "Orbit Tech",
+  "industry": "ecommerce",
+  "location": "Delhi",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 38.5,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Orbit Tech is an ecommerce company hiring a mid Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 30,
+  "title": "Backend Developer",
+  "company": "Zen Tech",
+  "industry": "crypto",
+  "location": "Pune",
+  "work_mode": "hybrid",
+  "seniority": "intern",
+  "salary_lpa": 40.4,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Zen Tech is a crypto company hiring an intern Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 31,
+  "title": "Backend Developer",
+  "company": "Lumen Tech",
+  "industry": "crypto",
+  "location": "Mumbai",
+  "work_mode": "onsite",
+  "seniority": "intern",
+  "salary_lpa": 42.8,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Lumen Tech is a crypto company hiring an intern Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 32,
+  "title": "DevOps Engineer",
+  "company": "Apex Labs",
+  "industry": "edtech",
+  "location": "Pune",
+  "work_mode": "onsite",
+  "seniority": "junior",
+  "salary_lpa": 41.1,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Apex Labs is an edtech company hiring a junior DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 33,
+  "title": "Product Manager",
+  "company": "Quanta Systems",
+  "industry": "edtech",
+  "location": "Delhi",
+  "work_mode": "onsite",
+  "seniority": "senior",
+  "salary_lpa": 9.4,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Quanta Systems is an edtech company hiring a senior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 34,
+  "title": "Data Scientist",
+  "company": "Lumen Systems",
+  "industry": "healthtech",
+  "location": "Pune",
+  "work_mode": "remote",
+  "seniority": "junior",
+  "salary_lpa": 14.3,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Lumen Systems is a healthtech company hiring a junior Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 35,
+  "title": "Data Analyst",
+  "company": "Blue Works",
+  "industry": "logistics",
+  "location": "Hyderabad",
+  "work_mode": "onsite",
+  "seniority": "junior",
+  "salary_lpa": 21.2,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Blue Works is a logistics company hiring a junior Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 36,
+  "title": "Machine Learning Engineer",
+  "company": "Vertex Tech",
+  "industry": "fintech",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 25.8,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Vertex Tech is a fintech company hiring a mid Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 37,
+  "title": "Frontend Developer",
+  "company": "Vertex Systems",
+  "industry": "logistics",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 35.8,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Vertex Systems is a logistics company hiring an intern Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 38,
+  "title": "Machine Learning Engineer",
+  "company": "Vertex Labs",
+  "industry": "edtech",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "junior",
+  "salary_lpa": 17.4,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Vertex Labs is an edtech company hiring a junior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 39,
+  "title": "Frontend Developer",
+  "company": "Zen Labs",
+  "industry": "logistics",
+  "location": "Pune",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 15.4,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Zen Labs is a logistics company hiring a senior Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 40,
+  "title": "Product Manager",
+  "company": "Kite Labs",
+  "industry": "healthtech",
+  "location": "Bangalore",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 17.4,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Kite Labs is a healthtech company hiring a senior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 41,
+  "title": "Frontend Developer",
+  "company": "Pixel Tech",
+  "industry": "logistics",
+  "location": "Delhi",
+  "work_mode": "onsite",
+  "seniority": "junior",
+  "salary_lpa": 37.1,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Pixel Tech is a logistics company hiring a junior Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 42,
+  "title": "Frontend Developer",
+  "company": "Kite Systems",
+  "industry": "ecommerce",
+  "location": "Mumbai",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 21.1,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Kite Systems is an ecommerce company hiring a mid Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 43,
+  "title": "Backend Developer",
+  "company": "Zen Systems",
+  "industry": "defence",
+  "location": "Mumbai",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 12.7,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Zen Systems is a defence company hiring a mid Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 44,
+  "title": "Data Analyst",
+  "company": "Quanta Systems",
+  "industry": "healthtech",
+  "location": "Hyderabad",
+  "work_mode": "remote",
+  "seniority": "junior",
+  "salary_lpa": 43.7,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Quanta Systems is a healthtech company hiring a junior Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 45,
+  "title": "Machine Learning Engineer",
+  "company": "Vertex Systems",
+  "industry": "healthtech",
+  "location": "Pune",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 33.0,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Vertex Systems is a healthtech company hiring a senior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 46,
+  "title": "Frontend Developer",
+  "company": "Lumen Systems",
+  "industry": "adtech",
+  "location": "Hyderabad",
+  "work_mode": "hybrid",
+  "seniority": "mid",
+  "salary_lpa": 7.8,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Lumen Systems is an adtech company hiring a mid Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 47,
+  "title": "Data Analyst",
+  "company": "Kite Tech",
+  "industry": "fintech",
+  "location": "Mumbai",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 4.7,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Kite Tech is a fintech company hiring a mid Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 48,
+  "title": "Data Analyst",
+  "company": "Kite Labs",
+  "industry": "logistics",
+  "location": "Bangalore",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 43.8,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Kite Labs is a logistics company hiring a mid Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 49,
+  "title": "Data Scientist",
+  "company": "Pixel Labs",
+  "industry": "healthtech",
+  "location": "Pune",
+  "work_mode": "hybrid",
+  "seniority": "mid",
+  "salary_lpa": 35.0,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Pixel Labs is a healthtech company hiring a mid Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 50,
+  "title": "Product Manager",
+  "company": "Lumen Systems",
+  "industry": "adtech",
+  "location": "Delhi",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 27.4,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Lumen Systems is an adtech company hiring a mid Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 51,
+  "title": "DevOps Engineer",
+  "company": "Pixel Labs",
+  "industry": "crypto",
+  "location": "Pune",
+  "work_mode": "hybrid",
+  "seniority": "intern",
+  "salary_lpa": 40.7,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Pixel Labs is a crypto company hiring an intern DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 52,
+  "title": "Data Analyst",
+  "company": "Pixel Labs",
+  "industry": "fintech",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 6.7,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Pixel Labs is a fintech company hiring an intern Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 53,
+  "title": "Product Manager",
+  "company": "Nova Works",
+  "industry": "healthtech",
+  "location": "Delhi",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 42.0,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Nova Works is a healthtech company hiring a senior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 54,
+  "title": "Data Analyst",
+  "company": "Kite Systems",
+  "industry": "edtech",
+  "location": "Bangalore",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 14.7,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Kite Systems is an edtech company hiring an intern Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 55,
+  "title": "Machine Learning Engineer",
+  "company": "Pixel Systems",
+  "industry": "ecommerce",
+  "location": "Hyderabad",
+  "work_mode": "hybrid",
+  "seniority": "mid",
+  "salary_lpa": 24.5,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Pixel Systems is an ecommerce company hiring a mid Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 56,
+  "title": "Machine Learning Engineer",
+  "company": "Nova Works",
+  "industry": "gambling",
+  "location": "Bangalore",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 4.8,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Nova Works is a gambling company hiring a mid Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 57,
+  "title": "Frontend Developer",
+  "company": "Kite Tech",
+  "industry": "logistics",
+  "location": "Pune",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 8.4,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Kite Tech is a logistics company hiring a junior Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 58,
+  "title": "Product Manager",
+  "company": "Kite Tech",
+  "industry": "adtech",
+  "location": "Delhi",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 32.2,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Kite Tech is an adtech company hiring a senior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 59,
+  "title": "Machine Learning Engineer",
+  "company": "Apex Tech",
+  "industry": "crypto",
+  "location": "Hyderabad",
+  "work_mode": "remote",
+  "seniority": "junior",
+  "salary_lpa": 38.3,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Apex Tech is a crypto company hiring a junior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 60,
+  "title": "Data Scientist",
+  "company": "Lumen Systems",
+  "industry": "healthtech",
+  "location": "Bangalore",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 31.3,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Lumen Systems is a healthtech company hiring a mid Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 61,
+  "title": "Backend Developer",
+  "company": "Blue Systems",
+  "industry": "logistics",
+  "location": "Hyderabad",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 22.8,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Blue Systems is a logistics company hiring a mid Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 62,
+  "title": "Machine Learning Engineer",
+  "company": "Nova Works",
+  "industry": "gambling",
+  "location": "Hyderabad",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 43.9,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Nova Works is a gambling company hiring a senior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 63,
+  "title": "Frontend Developer",
+  "company": "Nova Works",
+  "industry": "crypto",
+  "location": "Pune",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 11.5,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Nova Works is a crypto company hiring a junior Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 64,
+  "title": "Data Analyst",
+  "company": "Vertex Works",
+  "industry": "adtech",
+  "location": "Delhi",
+  "work_mode": "onsite",
+  "seniority": "intern",
+  "salary_lpa": 12.2,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Vertex Works is an adtech company hiring an intern Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 65,
+  "title": "Frontend Developer",
+  "company": "Pixel Labs",
+  "industry": "fintech",
+  "location": "Pune",
+  "work_mode": "hybrid",
+  "seniority": "intern",
+  "salary_lpa": 28.1,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Pixel Labs is a fintech company hiring an intern Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 66,
+  "title": "Backend Developer",
+  "company": "Pixel Systems",
+  "industry": "fintech",
+  "location": "Bangalore",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 43.3,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Pixel Systems is a fintech company hiring a mid Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 67,
+  "title": "Product Manager",
+  "company": "Quanta Tech",
+  "industry": "edtech",
+  "location": "Pune",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 33.7,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Quanta Tech is an edtech company hiring a senior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 68,
+  "title": "DevOps Engineer",
+  "company": "Kite Tech",
+  "industry": "edtech",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 41.3,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Kite Tech is an edtech company hiring an intern DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 69,
+  "title": "Product Manager",
+  "company": "Blue Systems",
+  "industry": "logistics",
+  "location": "Bangalore",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 5.7,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Blue Systems is a logistics company hiring an intern Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 70,
+  "title": "DevOps Engineer",
+  "company": "Lumen Tech",
+  "industry": "crypto",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 29.7,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Lumen Tech is a crypto company hiring an intern DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 71,
+  "title": "DevOps Engineer",
+  "company": "Vertex Works",
+  "industry": "logistics",
+  "location": "Bangalore",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 36.7,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Vertex Works is a logistics company hiring a junior DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 72,
+  "title": "DevOps Engineer",
+  "company": "Kite Labs",
+  "industry": "logistics",
+  "location": "Mumbai",
+  "work_mode": "hybrid",
+  "seniority": "intern",
+  "salary_lpa": 37.2,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Kite Labs is a logistics company hiring an intern DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 73,
+  "title": "Product Manager",
+  "company": "Orbit Systems",
+  "industry": "gambling",
+  "location": "Mumbai",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 38.7,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Orbit Systems is a gambling company hiring a junior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 74,
+  "title": "Data Scientist",
+  "company": "Nova Systems",
+  "industry": "defence",
+  "location": "Bangalore",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 10.0,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Nova Systems is a defence company hiring a mid Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 75,
+  "title": "Data Analyst",
+  "company": "Nova Tech",
+  "industry": "gambling",
+  "location": "Bangalore",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 15.0,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Nova Tech is a gambling company hiring a junior Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 76,
+  "title": "DevOps Engineer",
+  "company": "Vertex Works",
+  "industry": "healthtech",
+  "location": "Delhi",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 23.1,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Vertex Works is a healthtech company hiring a junior DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 77,
+  "title": "Backend Developer",
+  "company": "Pixel Labs",
+  "industry": "healthtech",
+  "location": "Mumbai",
+  "work_mode": "remote",
+  "seniority": "junior",
+  "salary_lpa": 15.9,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Pixel Labs is a healthtech company hiring a junior Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 78,
+  "title": "Data Scientist",
+  "company": "Pixel Tech",
+  "industry": "logistics",
+  "location": "Pune",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 7.1,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Pixel Tech is a logistics company hiring a senior Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 79,
+  "title": "Data Scientist",
+  "company": "Quanta Systems",
+  "industry": "edtech",
+  "location": "Delhi",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 24.9,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Quanta Systems is an edtech company hiring a mid Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 80,
+  "title": "Data Scientist",
+  "company": "Vertex Tech",
+  "industry": "crypto",
+  "location": "Mumbai",
+  "work_mode": "remote",
+  "seniority": "junior",
+  "salary_lpa": 10.5,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Vertex Tech is a crypto company hiring a junior Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 81,
+  "title": "Backend Developer",
+  "company": "Pixel Systems",
+  "industry": "defence",
+  "location": "Mumbai",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 19.4,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Pixel Systems is a defence company hiring a senior Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 82,
+  "title": "Data Scientist",
+  "company": "Quanta Works",
+  "industry": "crypto",
+  "location": "Mumbai",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 42.5,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Quanta Works is a crypto company hiring an intern Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 83,
+  "title": "Machine Learning Engineer",
+  "company": "Pixel Works",
+  "industry": "fintech",
+  "location": "Bangalore",
+  "work_mode": "hybrid",
+  "seniority": "mid",
+  "salary_lpa": 20.0,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Pixel Works is a fintech company hiring a mid Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 84,
+  "title": "Product Manager",
+  "company": "Lumen Works",
+  "industry": "healthtech",
+  "location": "Bangalore",
+  "work_mode": "hybrid",
+  "seniority": "mid",
+  "salary_lpa": 8.2,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Lumen Works is a healthtech company hiring a mid Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 85,
+  "title": "Product Manager",
+  "company": "Orbit Works",
+  "industry": "gambling",
+  "location": "Mumbai",
+  "work_mode": "onsite",
+  "seniority": "junior",
+  "salary_lpa": 16.9,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Orbit Works is a gambling company hiring a junior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 86,
+  "title": "Product Manager",
+  "company": "Nova Tech",
+  "industry": "crypto",
+  "location": "Delhi",
+  "work_mode": "onsite",
+  "seniority": "senior",
+  "salary_lpa": 12.3,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Nova Tech is a crypto company hiring a senior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 87,
+  "title": "Data Scientist",
+  "company": "Vertex Systems",
+  "industry": "fintech",
+  "location": "Hyderabad",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 6.0,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Vertex Systems is a fintech company hiring a senior Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 88,
+  "title": "Frontend Developer",
+  "company": "Vertex Tech",
+  "industry": "edtech",
+  "location": "Hyderabad",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 16.2,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Vertex Tech is an edtech company hiring a junior Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 89,
+  "title": "DevOps Engineer",
+  "company": "Orbit Works",
+  "industry": "gambling",
+  "location": "Mumbai",
+  "work_mode": "onsite",
+  "seniority": "senior",
+  "salary_lpa": 31.4,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Orbit Works is a gambling company hiring a senior DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 90,
+  "title": "Data Scientist",
+  "company": "Zen Systems",
+  "industry": "edtech",
+  "location": "Delhi",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 26.6,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Zen Systems is an edtech company hiring a junior Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 91,
+  "title": "Backend Developer",
+  "company": "Lumen Systems",
+  "industry": "crypto",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 14.0,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Lumen Systems is a crypto company hiring a senior Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 92,
+  "title": "Machine Learning Engineer",
+  "company": "Quanta Systems",
+  "industry": "crypto",
+  "location": "Hyderabad",
+  "work_mode": "hybrid",
+  "seniority": "intern",
+  "salary_lpa": 37.2,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Quanta Systems is a crypto company hiring an intern Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 93,
+  "title": "Machine Learning Engineer",
+  "company": "Lumen Tech",
+  "industry": "fintech",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 19.5,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Lumen Tech is a fintech company hiring a senior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 94,
+  "title": "Data Analyst",
+  "company": "Pixel Works",
+  "industry": "fintech",
+  "location": "Pune",
+  "work_mode": "onsite",
+  "seniority": "senior",
+  "salary_lpa": 24.6,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Pixel Works is a fintech company hiring a senior Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 95,
+  "title": "DevOps Engineer",
+  "company": "Pixel Systems",
+  "industry": "ecommerce",
+  "location": "Mumbai",
+  "work_mode": "hybrid",
+  "seniority": "intern",
+  "salary_lpa": 30.5,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Pixel Systems is an ecommerce company hiring an intern DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 96,
+  "title": "Backend Developer",
+  "company": "Apex Labs",
+  "industry": "gambling",
+  "location": "Mumbai",
+  "work_mode": "onsite",
+  "seniority": "intern",
+  "salary_lpa": 35.3,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Apex Labs is a gambling company hiring an intern Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 97,
+  "title": "Product Manager",
+  "company": "Nova Labs",
+  "industry": "defence",
+  "location": "Mumbai",
+  "work_mode": "onsite",
+  "seniority": "senior",
+  "salary_lpa": 39.1,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Nova Labs is a defence company hiring a senior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 98,
+  "title": "Backend Developer",
+  "company": "Orbit Systems",
+  "industry": "ecommerce",
+  "location": "Pune",
+  "work_mode": "onsite",
+  "seniority": "intern",
+  "salary_lpa": 43.8,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Orbit Systems is an ecommerce company hiring an intern Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 99,
+  "title": "Data Scientist",
+  "company": "Kite Labs",
+  "industry": "defence",
+  "location": "Bangalore",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 13.5,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Kite Labs is a defence company hiring an intern Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 100,
+  "title": "Data Scientist",
+  "company": "Pixel Tech",
+  "industry": "gambling",
+  "location": "Bangalore",
+  "work_mode": "remote",
+  "seniority": "junior",
+  "salary_lpa": 6.9,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Pixel Tech is a gambling company hiring a junior Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 101,
+  "title": "Frontend Developer",
+  "company": "Pixel Systems",
+  "industry": "ecommerce",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 4.4,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Pixel Systems is an ecommerce company hiring a senior Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 102,
+  "title": "Data Analyst",
+  "company": "Quanta Systems",
+  "industry": "defence",
+  "location": "Mumbai",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 13.6,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Quanta Systems is a defence company hiring a mid Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 103,
+  "title": "Machine Learning Engineer",
+  "company": "Pixel Labs",
+  "industry": "fintech",
+  "location": "Bangalore",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 24.4,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Pixel Labs is a fintech company hiring a senior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 104,
+  "title": "DevOps Engineer",
+  "company": "Pixel Systems",
+  "industry": "adtech",
+  "location": "Mumbai",
+  "work_mode": "hybrid",
+  "seniority": "intern",
+  "salary_lpa": 13.3,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Pixel Systems is an adtech company hiring an intern DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 105,
+  "title": "Data Scientist",
+  "company": "Quanta Tech",
+  "industry": "crypto",
+  "location": "Pune",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 36.7,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Quanta Tech is a crypto company hiring a senior Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 106,
+  "title": "DevOps Engineer",
+  "company": "Orbit Tech",
+  "industry": "logistics",
+  "location": "Pune",
+  "work_mode": "hybrid",
+  "seniority": "intern",
+  "salary_lpa": 35.4,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Orbit Tech is a logistics company hiring an intern DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 107,
+  "title": "Machine Learning Engineer",
+  "company": "Orbit Works",
+  "industry": "ecommerce",
+  "location": "Hyderabad",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 43.0,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Orbit Works is an ecommerce company hiring a senior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 108,
+  "title": "Backend Developer",
+  "company": "Vertex Tech",
+  "industry": "edtech",
+  "location": "Bangalore",
+  "work_mode": "onsite",
+  "seniority": "junior",
+  "salary_lpa": 10.0,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Vertex Tech is an edtech company hiring a junior Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 109,
+  "title": "Backend Developer",
+  "company": "Nova Systems",
+  "industry": "fintech",
+  "location": "Mumbai",
+  "work_mode": "remote",
+  "seniority": "junior",
+  "salary_lpa": 33.1,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Nova Systems is a fintech company hiring a junior Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 110,
+  "title": "Machine Learning Engineer",
+  "company": "Quanta Labs",
+  "industry": "adtech",
+  "location": "Bangalore",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 17.5,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Quanta Labs is an adtech company hiring a senior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 111,
+  "title": "Machine Learning Engineer",
+  "company": "Nova Works",
+  "industry": "logistics",
+  "location": "Mumbai",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 44.4,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Nova Works is a logistics company hiring a senior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 112,
+  "title": "Backend Developer",
+  "company": "Nova Labs",
+  "industry": "edtech",
+  "location": "Hyderabad",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 18.4,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Nova Labs is an edtech company hiring an intern Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 113,
+  "title": "Data Scientist",
+  "company": "Lumen Works",
+  "industry": "logistics",
+  "location": "Hyderabad",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 7.6,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Lumen Works is a logistics company hiring a junior Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 114,
+  "title": "DevOps Engineer",
+  "company": "Quanta Tech",
+  "industry": "defence",
+  "location": "Pune",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 18.9,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Quanta Tech is a defence company hiring a junior DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 115,
+  "title": "Backend Developer",
+  "company": "Orbit Tech",
+  "industry": "fintech",
+  "location": "Bangalore",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 5.4,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Orbit Tech is a fintech company hiring a senior Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 116,
+  "title": "Data Scientist",
+  "company": "Orbit Labs",
+  "industry": "fintech",
+  "location": "Delhi",
+  "work_mode": "hybrid",
+  "seniority": "mid",
+  "salary_lpa": 18.9,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Orbit Labs is a fintech company hiring a mid Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 117,
+  "title": "Data Analyst",
+  "company": "Quanta Works",
+  "industry": "fintech",
+  "location": "Hyderabad",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 33.6,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Quanta Works is a fintech company hiring a mid Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 118,
+  "title": "Frontend Developer",
+  "company": "Orbit Labs",
+  "industry": "healthtech",
+  "location": "Mumbai",
+  "work_mode": "onsite",
+  "seniority": "intern",
+  "salary_lpa": 43.2,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Orbit Labs is a healthtech company hiring an intern Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 119,
+  "title": "Product Manager",
+  "company": "Lumen Tech",
+  "industry": "adtech",
+  "location": "Pune",
+  "work_mode": "hybrid",
+  "seniority": "mid",
+  "salary_lpa": 11.5,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Lumen Tech is an adtech company hiring a mid Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 120,
+  "title": "Product Manager",
+  "company": "Blue Systems",
+  "industry": "gambling",
+  "location": "Hyderabad",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 22.9,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Blue Systems is a gambling company hiring a junior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 121,
+  "title": "Product Manager",
+  "company": "Lumen Systems",
+  "industry": "healthtech",
+  "location": "Pune",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 6.7,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Lumen Systems is a healthtech company hiring a junior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 122,
+  "title": "Data Scientist",
+  "company": "Apex Tech",
+  "industry": "defence",
+  "location": "Bangalore",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 14.9,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Apex Tech is a defence company hiring a mid Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 123,
+  "title": "Data Scientist",
+  "company": "Lumen Tech",
+  "industry": "ecommerce",
+  "location": "Mumbai",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 13.6,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Lumen Tech is an ecommerce company hiring an intern Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 124,
+  "title": "Backend Developer",
+  "company": "Kite Labs",
+  "industry": "defence",
+  "location": "Hyderabad",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 15.5,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Kite Labs is a defence company hiring a junior Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 125,
+  "title": "Data Analyst",
+  "company": "Pixel Systems",
+  "industry": "crypto",
+  "location": "Mumbai",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 11.6,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Pixel Systems is a crypto company hiring a mid Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 126,
+  "title": "Machine Learning Engineer",
+  "company": "Blue Systems",
+  "industry": "edtech",
+  "location": "Hyderabad",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 20.2,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Blue Systems is an edtech company hiring a mid Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 127,
+  "title": "Machine Learning Engineer",
+  "company": "Zen Tech",
+  "industry": "logistics",
+  "location": "Bangalore",
+  "work_mode": "remote",
+  "seniority": "junior",
+  "salary_lpa": 4.2,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Zen Tech is a logistics company hiring a junior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 128,
+  "title": "Product Manager",
+  "company": "Quanta Labs",
+  "industry": "ecommerce",
+  "location": "Hyderabad",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 8.9,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Quanta Labs is an ecommerce company hiring a senior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 129,
+  "title": "Machine Learning Engineer",
+  "company": "Quanta Systems",
+  "industry": "ecommerce",
+  "location": "Mumbai",
+  "work_mode": "onsite",
+  "seniority": "intern",
+  "salary_lpa": 14.7,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Quanta Systems is an ecommerce company hiring an intern Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 130,
+  "title": "Product Manager",
+  "company": "Blue Works",
+  "industry": "fintech",
+  "location": "Pune",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 19.1,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Blue Works is a fintech company hiring an intern Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 131,
+  "title": "Machine Learning Engineer",
+  "company": "Pixel Labs",
+  "industry": "fintech",
+  "location": "Delhi",
+  "work_mode": "onsite",
+  "seniority": "junior",
+  "salary_lpa": 30.7,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Pixel Labs is a fintech company hiring a junior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 132,
+  "title": "Machine Learning Engineer",
+  "company": "Lumen Works",
+  "industry": "fintech",
+  "location": "Pune",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 16.8,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Lumen Works is a fintech company hiring a mid Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 133,
+  "title": "Machine Learning Engineer",
+  "company": "Kite Tech",
+  "industry": "fintech",
+  "location": "Bangalore",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 8.2,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Kite Tech is a fintech company hiring a senior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 134,
+  "title": "Backend Developer",
+  "company": "Kite Labs",
+  "industry": "logistics",
+  "location": "Pune",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 32.5,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Kite Labs is a logistics company hiring a junior Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 135,
+  "title": "Backend Developer",
+  "company": "Lumen Labs",
+  "industry": "gambling",
+  "location": "Hyderabad",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 27.2,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Lumen Labs is a gambling company hiring a mid Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 136,
+  "title": "Data Analyst",
+  "company": "Nova Works",
+  "industry": "adtech",
+  "location": "Pune",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 33.8,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Nova Works is an adtech company hiring a senior Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 137,
+  "title": "Machine Learning Engineer",
+  "company": "Apex Tech",
+  "industry": "fintech",
+  "location": "Bangalore",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 20.7,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Apex Tech is a fintech company hiring a senior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 138,
+  "title": "Data Analyst",
+  "company": "Apex Labs",
+  "industry": "defence",
+  "location": "Bangalore",
+  "work_mode": "onsite",
+  "seniority": "junior",
+  "salary_lpa": 9.8,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Apex Labs is a defence company hiring a junior Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 139,
+  "title": "Product Manager",
+  "company": "Blue Works",
+  "industry": "adtech",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 10.0,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Blue Works is an adtech company hiring an intern Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 140,
+  "title": "Data Analyst",
+  "company": "Zen Labs",
+  "industry": "edtech",
+  "location": "Mumbai",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 34.9,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Zen Labs is an edtech company hiring a junior Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 141,
+  "title": "Product Manager",
+  "company": "Apex Labs",
+  "industry": "ecommerce",
+  "location": "Mumbai",
+  "work_mode": "hybrid",
+  "seniority": "mid",
+  "salary_lpa": 6.2,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Apex Labs is an ecommerce company hiring a mid Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 142,
+  "title": "DevOps Engineer",
+  "company": "Blue Systems",
+  "industry": "adtech",
+  "location": "Pune",
+  "work_mode": "onsite",
+  "seniority": "intern",
+  "salary_lpa": 20.6,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Blue Systems is an adtech company hiring an intern DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 143,
+  "title": "Product Manager",
+  "company": "Apex Systems",
+  "industry": "ecommerce",
+  "location": "Bangalore",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 42.5,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Apex Systems is an ecommerce company hiring a senior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 144,
+  "title": "Machine Learning Engineer",
+  "company": "Zen Systems",
+  "industry": "adtech",
+  "location": "Pune",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 37.4,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Zen Systems is an adtech company hiring a mid Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 145,
+  "title": "Machine Learning Engineer",
+  "company": "Quanta Labs",
+  "industry": "fintech",
+  "location": "Mumbai",
+  "work_mode": "onsite",
+  "seniority": "intern",
+  "salary_lpa": 22.7,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Quanta Labs is a fintech company hiring an intern Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 146,
+  "title": "Product Manager",
+  "company": "Pixel Systems",
+  "industry": "gambling",
+  "location": "Mumbai",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 31.0,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Pixel Systems is a gambling company hiring a senior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 147,
+  "title": "Backend Developer",
+  "company": "Apex Labs",
+  "industry": "logistics",
+  "location": "Bangalore",
+  "work_mode": "onsite",
+  "seniority": "senior",
+  "salary_lpa": 44.4,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Apex Labs is a logistics company hiring a senior Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 148,
+  "title": "Backend Developer",
+  "company": "Blue Tech",
+  "industry": "ecommerce",
+  "location": "Pune",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 20.4,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Blue Tech is an ecommerce company hiring a senior Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 149,
+  "title": "Data Scientist",
+  "company": "Lumen Works",
+  "industry": "edtech",
+  "location": "Bangalore",
+  "work_mode": "hybrid",
+  "seniority": "mid",
+  "salary_lpa": 24.7,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Lumen Works is an edtech company hiring a mid Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 150,
+  "title": "DevOps Engineer",
+  "company": "Apex Labs",
+  "industry": "fintech",
+  "location": "Hyderabad",
+  "work_mode": "onsite",
+  "seniority": "intern",
+  "salary_lpa": 25.0,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Apex Labs is a fintech company hiring an intern DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 151,
+  "title": "Data Scientist",
+  "company": "Apex Labs",
+  "industry": "logistics",
+  "location": "Bangalore",
+  "work_mode": "onsite",
+  "seniority": "senior",
+  "salary_lpa": 34.0,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Apex Labs is a logistics company hiring a senior Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 152,
+  "title": "Product Manager",
+  "company": "Apex Tech",
+  "industry": "healthtech",
+  "location": "Hyderabad",
+  "work_mode": "remote",
+  "seniority": "junior",
+  "salary_lpa": 32.1,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Apex Tech is a healthtech company hiring a junior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 153,
+  "title": "DevOps Engineer",
+  "company": "Quanta Works",
+  "industry": "ecommerce",
+  "location": "Pune",
+  "work_mode": "hybrid",
+  "seniority": "intern",
+  "salary_lpa": 40.8,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Quanta Works is an ecommerce company hiring an intern DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 154,
+  "title": "Data Analyst",
+  "company": "Pixel Tech",
+  "industry": "defence",
+  "location": "Pune",
+  "work_mode": "onsite",
+  "seniority": "junior",
+  "salary_lpa": 14.8,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Pixel Tech is a defence company hiring a junior Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 155,
+  "title": "Frontend Developer",
+  "company": "Quanta Labs",
+  "industry": "ecommerce",
+  "location": "Pune",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 20.5,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Quanta Labs is an ecommerce company hiring a mid Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 156,
+  "title": "DevOps Engineer",
+  "company": "Lumen Systems",
+  "industry": "gambling",
+  "location": "Hyderabad",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 35.5,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Lumen Systems is a gambling company hiring a mid DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 157,
+  "title": "Data Scientist",
+  "company": "Kite Labs",
+  "industry": "crypto",
+  "location": "Hyderabad",
+  "work_mode": "onsite",
+  "seniority": "senior",
+  "salary_lpa": 29.8,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Kite Labs is a crypto company hiring a senior Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 158,
+  "title": "Backend Developer",
+  "company": "Lumen Works",
+  "industry": "crypto",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 18.8,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Lumen Works is a crypto company hiring a mid Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 159,
+  "title": "Product Manager",
+  "company": "Orbit Systems",
+  "industry": "healthtech",
+  "location": "Delhi",
+  "work_mode": "onsite",
+  "seniority": "senior",
+  "salary_lpa": 43.3,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Orbit Systems is a healthtech company hiring a senior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 160,
+  "title": "Data Analyst",
+  "company": "Pixel Works",
+  "industry": "logistics",
+  "location": "Bangalore",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 5.4,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Pixel Works is a logistics company hiring a mid Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 161,
+  "title": "Machine Learning Engineer",
+  "company": "Lumen Works",
+  "industry": "gambling",
+  "location": "Bangalore",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 24.0,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Lumen Works is a gambling company hiring a senior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 162,
+  "title": "Frontend Developer",
+  "company": "Nova Labs",
+  "industry": "fintech",
+  "location": "Delhi",
+  "work_mode": "hybrid",
+  "seniority": "intern",
+  "salary_lpa": 16.5,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Nova Labs is a fintech company hiring an intern Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 163,
+  "title": "Frontend Developer",
+  "company": "Lumen Works",
+  "industry": "crypto",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "junior",
+  "salary_lpa": 12.4,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Lumen Works is a crypto company hiring a junior Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 164,
+  "title": "Frontend Developer",
+  "company": "Apex Labs",
+  "industry": "defence",
+  "location": "Pune",
+  "work_mode": "onsite",
+  "seniority": "junior",
+  "salary_lpa": 10.1,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Apex Labs is a defence company hiring a junior Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 165,
+  "title": "Data Scientist",
+  "company": "Pixel Tech",
+  "industry": "healthtech",
+  "location": "Hyderabad",
+  "work_mode": "remote",
+  "seniority": "junior",
+  "salary_lpa": 6.3,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Pixel Tech is a healthtech company hiring a junior Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 166,
+  "title": "Product Manager",
+  "company": "Blue Tech",
+  "industry": "logistics",
+  "location": "Delhi",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 34.1,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Blue Tech is a logistics company hiring a mid Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 167,
+  "title": "Machine Learning Engineer",
+  "company": "Nova Labs",
+  "industry": "edtech",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 20.6,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Nova Labs is an edtech company hiring an intern Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 168,
+  "title": "Machine Learning Engineer",
+  "company": "Zen Labs",
+  "industry": "edtech",
+  "location": "Delhi",
+  "work_mode": "onsite",
+  "seniority": "intern",
+  "salary_lpa": 30.9,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Zen Labs is an edtech company hiring an intern Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 169,
+  "title": "Machine Learning Engineer",
+  "company": "Orbit Tech",
+  "industry": "edtech",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 24.9,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Orbit Tech is an edtech company hiring a senior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 170,
+  "title": "Data Scientist",
+  "company": "Vertex Labs",
+  "industry": "gambling",
+  "location": "Mumbai",
+  "work_mode": "hybrid",
+  "seniority": "intern",
+  "salary_lpa": 34.6,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Vertex Labs is a gambling company hiring an intern Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 171,
+  "title": "Backend Developer",
+  "company": "Apex Systems",
+  "industry": "healthtech",
+  "location": "Bangalore",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 13.5,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Apex Systems is a healthtech company hiring a senior Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 172,
+  "title": "Data Scientist",
+  "company": "Pixel Labs",
+  "industry": "healthtech",
+  "location": "Hyderabad",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 26.7,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Pixel Labs is a healthtech company hiring a mid Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 173,
+  "title": "Backend Developer",
+  "company": "Pixel Systems",
+  "industry": "logistics",
+  "location": "Bangalore",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 4.6,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Pixel Systems is a logistics company hiring a mid Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 174,
+  "title": "Data Analyst",
+  "company": "Apex Works",
+  "industry": "ecommerce",
+  "location": "Pune",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 17.5,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Apex Works is an ecommerce company hiring a junior Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 175,
+  "title": "Machine Learning Engineer",
+  "company": "Vertex Labs",
+  "industry": "adtech",
+  "location": "Bangalore",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 43.2,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Vertex Labs is an adtech company hiring a senior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 176,
+  "title": "Machine Learning Engineer",
+  "company": "Lumen Labs",
+  "industry": "gambling",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "junior",
+  "salary_lpa": 9.9,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Lumen Labs is a gambling company hiring a junior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 177,
+  "title": "Data Scientist",
+  "company": "Blue Systems",
+  "industry": "healthtech",
+  "location": "Hyderabad",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 32.7,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Blue Systems is a healthtech company hiring an intern Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 178,
+  "title": "Data Scientist",
+  "company": "Nova Labs",
+  "industry": "fintech",
+  "location": "Bangalore",
+  "work_mode": "remote",
+  "seniority": "junior",
+  "salary_lpa": 39.1,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Nova Labs is a fintech company hiring a junior Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 179,
+  "title": "Product Manager",
+  "company": "Kite Labs",
+  "industry": "crypto",
+  "location": "Mumbai",
+  "work_mode": "remote",
+  "seniority": "junior",
+  "salary_lpa": 14.1,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Kite Labs is a crypto company hiring a junior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 180,
+  "title": "Machine Learning Engineer",
+  "company": "Nova Labs",
+  "industry": "healthtech",
+  "location": "Hyderabad",
+  "work_mode": "hybrid",
+  "seniority": "intern",
+  "salary_lpa": 8.1,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Nova Labs is a healthtech company hiring an intern Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 181,
+  "title": "Data Scientist",
+  "company": "Quanta Works",
+  "industry": "ecommerce",
+  "location": "Mumbai",
+  "work_mode": "hybrid",
+  "seniority": "mid",
+  "salary_lpa": 4.9,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Quanta Works is an ecommerce company hiring a mid Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 182,
+  "title": "Data Analyst",
+  "company": "Quanta Works",
+  "industry": "gambling",
+  "location": "Delhi",
+  "work_mode": "onsite",
+  "seniority": "intern",
+  "salary_lpa": 23.5,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Quanta Works is a gambling company hiring an intern Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 183,
+  "title": "Data Analyst",
+  "company": "Nova Tech",
+  "industry": "fintech",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 18.2,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Nova Tech is a fintech company hiring a senior Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 184,
+  "title": "DevOps Engineer",
+  "company": "Zen Works",
+  "industry": "fintech",
+  "location": "Pune",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 4.1,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Zen Works is a fintech company hiring a junior DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 185,
+  "title": "Machine Learning Engineer",
+  "company": "Nova Works",
+  "industry": "gambling",
+  "location": "Mumbai",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 24.2,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Nova Works is a gambling company hiring an intern Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 186,
+  "title": "Product Manager",
+  "company": "Blue Works",
+  "industry": "edtech",
+  "location": "Delhi",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 27.7,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Blue Works is an edtech company hiring a senior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 187,
+  "title": "Machine Learning Engineer",
+  "company": "Orbit Tech",
+  "industry": "gambling",
+  "location": "Pune",
+  "work_mode": "remote",
+  "seniority": "junior",
+  "salary_lpa": 42.5,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Orbit Tech is a gambling company hiring a junior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 188,
+  "title": "Product Manager",
+  "company": "Kite Labs",
+  "industry": "healthtech",
+  "location": "Hyderabad",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 7.9,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Kite Labs is a healthtech company hiring a senior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 189,
+  "title": "Backend Developer",
+  "company": "Nova Works",
+  "industry": "healthtech",
+  "location": "Pune",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 14.8,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Nova Works is a healthtech company hiring a senior Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 190,
+  "title": "Frontend Developer",
+  "company": "Lumen Systems",
+  "industry": "logistics",
+  "location": "Mumbai",
+  "work_mode": "remote",
+  "seniority": "junior",
+  "salary_lpa": 25.8,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Lumen Systems is a logistics company hiring a junior Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 191,
+  "title": "Product Manager",
+  "company": "Blue Works",
+  "industry": "fintech",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 39.6,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Blue Works is a fintech company hiring a mid Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 192,
+  "title": "Backend Developer",
+  "company": "Apex Tech",
+  "industry": "logistics",
+  "location": "Mumbai",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 35.7,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Apex Tech is a logistics company hiring a mid Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 193,
+  "title": "Frontend Developer",
+  "company": "Quanta Tech",
+  "industry": "ecommerce",
+  "location": "Pune",
+  "work_mode": "onsite",
+  "seniority": "junior",
+  "salary_lpa": 11.9,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Quanta Tech is an ecommerce company hiring a junior Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 194,
+  "title": "Data Analyst",
+  "company": "Orbit Works",
+  "industry": "edtech",
+  "location": "Delhi",
+  "work_mode": "onsite",
+  "seniority": "junior",
+  "salary_lpa": 18.3,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Orbit Works is an edtech company hiring a junior Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 195,
+  "title": "Machine Learning Engineer",
+  "company": "Pixel Labs",
+  "industry": "crypto",
+  "location": "Pune",
+  "work_mode": "onsite",
+  "seniority": "junior",
+  "salary_lpa": 8.2,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Pixel Labs is a crypto company hiring a junior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 196,
+  "title": "Backend Developer",
+  "company": "Pixel Works",
+  "industry": "edtech",
+  "location": "Mumbai",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 12.0,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Pixel Works is an edtech company hiring a junior Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 197,
+  "title": "DevOps Engineer",
+  "company": "Orbit Tech",
+  "industry": "healthtech",
+  "location": "Mumbai",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 4.5,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Orbit Tech is a healthtech company hiring a mid DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 198,
+  "title": "Product Manager",
+  "company": "Kite Works",
+  "industry": "adtech",
+  "location": "Mumbai",
+  "work_mode": "remote",
+  "seniority": "junior",
+  "salary_lpa": 9.8,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Kite Works is an adtech company hiring a junior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 199,
+  "title": "Frontend Developer",
+  "company": "Orbit Tech",
+  "industry": "adtech",
+  "location": "Delhi",
+  "work_mode": "onsite",
+  "seniority": "intern",
+  "salary_lpa": 34.7,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Orbit Tech is an adtech company hiring an intern Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 200,
+  "title": "Backend Developer",
+  "company": "Apex Labs",
+  "industry": "ecommerce",
+  "location": "Mumbai",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 16.8,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Apex Labs is an ecommerce company hiring a junior Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 201,
+  "title": "DevOps Engineer",
+  "company": "Orbit Tech",
+  "industry": "healthtech",
+  "location": "Pune",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 38.8,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Orbit Tech is a healthtech company hiring a senior DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 202,
+  "title": "Backend Developer",
+  "company": "Blue Tech",
+  "industry": "defence",
+  "location": "Delhi",
+  "work_mode": "onsite",
+  "seniority": "intern",
+  "salary_lpa": 31.1,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Blue Tech is a defence company hiring an intern Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 203,
+  "title": "Product Manager",
+  "company": "Nova Tech",
+  "industry": "edtech",
+  "location": "Mumbai",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 5.6,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Nova Tech is an edtech company hiring a mid Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 204,
+  "title": "Frontend Developer",
+  "company": "Orbit Works",
+  "industry": "ecommerce",
+  "location": "Bangalore",
+  "work_mode": "onsite",
+  "seniority": "junior",
+  "salary_lpa": 22.7,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Orbit Works is an ecommerce company hiring a junior Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 205,
+  "title": "Machine Learning Engineer",
+  "company": "Quanta Works",
+  "industry": "defence",
+  "location": "Mumbai",
+  "work_mode": "onsite",
+  "seniority": "intern",
+  "salary_lpa": 42.9,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Quanta Works is a defence company hiring an intern Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 206,
+  "title": "Machine Learning Engineer",
+  "company": "Kite Labs",
+  "industry": "edtech",
+  "location": "Delhi",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 30.1,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Kite Labs is an edtech company hiring a senior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 207,
+  "title": "Data Analyst",
+  "company": "Lumen Labs",
+  "industry": "gambling",
+  "location": "Bangalore",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 21.2,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Lumen Labs is a gambling company hiring a senior Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 208,
+  "title": "Backend Developer",
+  "company": "Zen Systems",
+  "industry": "crypto",
+  "location": "Hyderabad",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 20.4,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Zen Systems is a crypto company hiring a mid Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 209,
+  "title": "Frontend Developer",
+  "company": "Vertex Systems",
+  "industry": "ecommerce",
+  "location": "Pune",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 42.1,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Vertex Systems is an ecommerce company hiring a senior Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 210,
+  "title": "Data Scientist",
+  "company": "Kite Systems",
+  "industry": "ecommerce",
+  "location": "Pune",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 31.3,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Kite Systems is an ecommerce company hiring a senior Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 211,
+  "title": "Product Manager",
+  "company": "Pixel Systems",
+  "industry": "adtech",
+  "location": "Mumbai",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 36.1,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Pixel Systems is an adtech company hiring a senior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 212,
+  "title": "Machine Learning Engineer",
+  "company": "Pixel Tech",
+  "industry": "gambling",
+  "location": "Pune",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 4.1,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Pixel Tech is a gambling company hiring a senior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 213,
+  "title": "DevOps Engineer",
+  "company": "Orbit Works",
+  "industry": "gambling",
+  "location": "Hyderabad",
+  "work_mode": "hybrid",
+  "seniority": "mid",
+  "salary_lpa": 23.9,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Orbit Works is a gambling company hiring a mid DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 214,
+  "title": "Frontend Developer",
+  "company": "Apex Works",
+  "industry": "healthtech",
+  "location": "Mumbai",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 7.5,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Apex Works is a healthtech company hiring a mid Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 215,
+  "title": "Frontend Developer",
+  "company": "Kite Works",
+  "industry": "crypto",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "junior",
+  "salary_lpa": 30.9,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Kite Works is a crypto company hiring a junior Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 216,
+  "title": "Machine Learning Engineer",
+  "company": "Pixel Labs",
+  "industry": "healthtech",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 39.0,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Pixel Labs is a healthtech company hiring a mid Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 217,
+  "title": "Machine Learning Engineer",
+  "company": "Apex Systems",
+  "industry": "defence",
+  "location": "Mumbai",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 10.9,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Apex Systems is a defence company hiring a mid Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 218,
+  "title": "DevOps Engineer",
+  "company": "Orbit Tech",
+  "industry": "healthtech",
+  "location": "Pune",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 7.2,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Orbit Tech is a healthtech company hiring a mid DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 219,
+  "title": "Product Manager",
+  "company": "Kite Labs",
+  "industry": "defence",
+  "location": "Hyderabad",
+  "work_mode": "hybrid",
+  "seniority": "intern",
+  "salary_lpa": 13.6,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Kite Labs is a defence company hiring an intern Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 220,
+  "title": "Machine Learning Engineer",
+  "company": "Kite Labs",
+  "industry": "defence",
+  "location": "Mumbai",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 41.1,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Kite Labs is a defence company hiring a senior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 221,
+  "title": "DevOps Engineer",
+  "company": "Vertex Systems",
+  "industry": "defence",
+  "location": "Delhi",
+  "work_mode": "onsite",
+  "seniority": "junior",
+  "salary_lpa": 39.4,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Vertex Systems is a defence company hiring a junior DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 222,
+  "title": "Data Scientist",
+  "company": "Vertex Tech",
+  "industry": "edtech",
+  "location": "Hyderabad",
+  "work_mode": "hybrid",
+  "seniority": "mid",
+  "salary_lpa": 19.4,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Vertex Tech is an edtech company hiring a mid Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 223,
+  "title": "Backend Developer",
+  "company": "Quanta Labs",
+  "industry": "healthtech",
+  "location": "Bangalore",
+  "work_mode": "onsite",
+  "seniority": "junior",
+  "salary_lpa": 5.9,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Quanta Labs is a healthtech company hiring a junior Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 224,
+  "title": "DevOps Engineer",
+  "company": "Kite Tech",
+  "industry": "crypto",
+  "location": "Mumbai",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 5.4,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Kite Tech is a crypto company hiring an intern DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 225,
+  "title": "DevOps Engineer",
+  "company": "Quanta Labs",
+  "industry": "adtech",
+  "location": "Hyderabad",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 23.5,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Quanta Labs is an adtech company hiring a junior DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 226,
+  "title": "Frontend Developer",
+  "company": "Pixel Tech",
+  "industry": "logistics",
+  "location": "Hyderabad",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 14.3,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Pixel Tech is a logistics company hiring a junior Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 227,
+  "title": "Data Scientist",
+  "company": "Quanta Tech",
+  "industry": "gambling",
+  "location": "Mumbai",
+  "work_mode": "hybrid",
+  "seniority": "mid",
+  "salary_lpa": 24.7,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Quanta Tech is a gambling company hiring a mid Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 228,
+  "title": "Data Analyst",
+  "company": "Orbit Tech",
+  "industry": "logistics",
+  "location": "Bangalore",
+  "work_mode": "hybrid",
+  "seniority": "mid",
+  "salary_lpa": 11.9,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Orbit Tech is a logistics company hiring a mid Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 229,
+  "title": "DevOps Engineer",
+  "company": "Blue Labs",
+  "industry": "gambling",
+  "location": "Bangalore",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 33.6,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Blue Labs is a gambling company hiring a junior DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 230,
+  "title": "Backend Developer",
+  "company": "Lumen Works",
+  "industry": "logistics",
+  "location": "Bangalore",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 5.9,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Lumen Works is a logistics company hiring an intern Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 231,
+  "title": "Product Manager",
+  "company": "Kite Tech",
+  "industry": "defence",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 29.7,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Kite Tech is a defence company hiring an intern Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 232,
+  "title": "DevOps Engineer",
+  "company": "Nova Tech",
+  "industry": "healthtech",
+  "location": "Pune",
+  "work_mode": "remote",
+  "seniority": "junior",
+  "salary_lpa": 31.2,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Nova Tech is a healthtech company hiring a junior DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 233,
+  "title": "Product Manager",
+  "company": "Zen Labs",
+  "industry": "fintech",
+  "location": "Hyderabad",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 36.2,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Zen Labs is a fintech company hiring a senior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 234,
+  "title": "Frontend Developer",
+  "company": "Apex Tech",
+  "industry": "gambling",
+  "location": "Bangalore",
+  "work_mode": "hybrid",
+  "seniority": "mid",
+  "salary_lpa": 4.8,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Apex Tech is a gambling company hiring a mid Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 235,
+  "title": "Frontend Developer",
+  "company": "Blue Labs",
+  "industry": "fintech",
+  "location": "Bangalore",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 27.6,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Blue Labs is a fintech company hiring a senior Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 236,
+  "title": "Backend Developer",
+  "company": "Nova Tech",
+  "industry": "defence",
+  "location": "Delhi",
+  "work_mode": "onsite",
+  "seniority": "intern",
+  "salary_lpa": 44.7,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Nova Tech is a defence company hiring an intern Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 237,
+  "title": "DevOps Engineer",
+  "company": "Lumen Labs",
+  "industry": "edtech",
+  "location": "Bangalore",
+  "work_mode": "onsite",
+  "seniority": "senior",
+  "salary_lpa": 23.4,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Lumen Labs is an edtech company hiring a senior DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 238,
+  "title": "Machine Learning Engineer",
+  "company": "Nova Labs",
+  "industry": "fintech",
+  "location": "Bangalore",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 12.9,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Nova Labs is a fintech company hiring a senior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 239,
+  "title": "Data Scientist",
+  "company": "Nova Works",
+  "industry": "edtech",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 22.5,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Nova Works is an edtech company hiring a senior Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 240,
+  "title": "DevOps Engineer",
+  "company": "Quanta Systems",
+  "industry": "edtech",
+  "location": "Bangalore",
+  "work_mode": "hybrid",
+  "seniority": "intern",
+  "salary_lpa": 29.8,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Quanta Systems is an edtech company hiring an intern DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 241,
+  "title": "DevOps Engineer",
+  "company": "Pixel Labs",
+  "industry": "defence",
+  "location": "Bangalore",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 6.5,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Pixel Labs is a defence company hiring a senior DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 242,
+  "title": "DevOps Engineer",
+  "company": "Pixel Works",
+  "industry": "healthtech",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 43.3,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Pixel Works is a healthtech company hiring a senior DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 243,
+  "title": "Product Manager",
+  "company": "Quanta Works",
+  "industry": "defence",
+  "location": "Delhi",
+  "work_mode": "onsite",
+  "seniority": "intern",
+  "salary_lpa": 22.0,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Quanta Works is a defence company hiring an intern Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 244,
+  "title": "DevOps Engineer",
+  "company": "Zen Works",
+  "industry": "edtech",
+  "location": "Pune",
+  "work_mode": "onsite",
+  "seniority": "junior",
+  "salary_lpa": 36.9,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Zen Works is an edtech company hiring a junior DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 245,
+  "title": "Backend Developer",
+  "company": "Pixel Works",
+  "industry": "adtech",
+  "location": "Hyderabad",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 6.5,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Pixel Works is an adtech company hiring a senior Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 246,
+  "title": "DevOps Engineer",
+  "company": "Apex Works",
+  "industry": "crypto",
+  "location": "Delhi",
+  "work_mode": "hybrid",
+  "seniority": "intern",
+  "salary_lpa": 44.0,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Apex Works is a crypto company hiring an intern DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 247,
+  "title": "Machine Learning Engineer",
+  "company": "Lumen Systems",
+  "industry": "adtech",
+  "location": "Mumbai",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 32.2,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Lumen Systems is an adtech company hiring a senior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 248,
+  "title": "Data Analyst",
+  "company": "Lumen Systems",
+  "industry": "gambling",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 15.8,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Lumen Systems is a gambling company hiring a mid Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 249,
+  "title": "Machine Learning Engineer",
+  "company": "Kite Tech",
+  "industry": "edtech",
+  "location": "Hyderabad",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 7.5,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Kite Tech is an edtech company hiring a mid Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 250,
+  "title": "Frontend Developer",
+  "company": "Orbit Systems",
+  "industry": "defence",
+  "location": "Hyderabad",
+  "work_mode": "onsite",
+  "seniority": "senior",
+  "salary_lpa": 6.4,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Orbit Systems is a defence company hiring a senior Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 251,
+  "title": "Backend Developer",
+  "company": "Pixel Labs",
+  "industry": "defence",
+  "location": "Mumbai",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 26.2,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Pixel Labs is a defence company hiring a junior Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 252,
+  "title": "Frontend Developer",
+  "company": "Orbit Tech",
+  "industry": "crypto",
+  "location": "Delhi",
+  "work_mode": "onsite",
+  "seniority": "intern",
+  "salary_lpa": 40.8,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Orbit Tech is a crypto company hiring an intern Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 253,
+  "title": "Product Manager",
+  "company": "Vertex Systems",
+  "industry": "logistics",
+  "location": "Pune",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 11.9,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Vertex Systems is a logistics company hiring a mid Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 254,
+  "title": "Machine Learning Engineer",
+  "company": "Blue Works",
+  "industry": "gambling",
+  "location": "Mumbai",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 39.1,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Blue Works is a gambling company hiring a mid Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 255,
+  "title": "Machine Learning Engineer",
+  "company": "Quanta Labs",
+  "industry": "fintech",
+  "location": "Hyderabad",
+  "work_mode": "onsite",
+  "seniority": "senior",
+  "salary_lpa": 23.0,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Quanta Labs is a fintech company hiring a senior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 256,
+  "title": "Data Scientist",
+  "company": "Blue Labs",
+  "industry": "edtech",
+  "location": "Hyderabad",
+  "work_mode": "hybrid",
+  "seniority": "mid",
+  "salary_lpa": 25.3,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Blue Labs is an edtech company hiring a mid Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 257,
+  "title": "Data Scientist",
+  "company": "Orbit Tech",
+  "industry": "healthtech",
+  "location": "Delhi",
+  "work_mode": "onsite",
+  "seniority": "intern",
+  "salary_lpa": 12.8,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Orbit Tech is a healthtech company hiring an intern Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 258,
+  "title": "Product Manager",
+  "company": "Zen Tech",
+  "industry": "gambling",
+  "location": "Delhi",
+  "work_mode": "onsite",
+  "seniority": "senior",
+  "salary_lpa": 43.5,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Zen Tech is a gambling company hiring a senior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 259,
+  "title": "Data Analyst",
+  "company": "Orbit Systems",
+  "industry": "fintech",
+  "location": "Mumbai",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 5.1,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Orbit Systems is a fintech company hiring a mid Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 260,
+  "title": "Data Scientist",
+  "company": "Vertex Tech",
+  "industry": "logistics",
+  "location": "Bangalore",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 30.2,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Vertex Tech is a logistics company hiring a mid Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 261,
+  "title": "Data Scientist",
+  "company": "Quanta Systems",
+  "industry": "healthtech",
+  "location": "Bangalore",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 24.8,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Quanta Systems is a healthtech company hiring a mid Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 262,
+  "title": "Machine Learning Engineer",
+  "company": "Quanta Systems",
+  "industry": "defence",
+  "location": "Pune",
+  "work_mode": "remote",
+  "seniority": "junior",
+  "salary_lpa": 5.6,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Quanta Systems is a defence company hiring a junior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 263,
+  "title": "Data Analyst",
+  "company": "Kite Labs",
+  "industry": "crypto",
+  "location": "Bangalore",
+  "work_mode": "hybrid",
+  "seniority": "intern",
+  "salary_lpa": 36.2,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Kite Labs is a crypto company hiring an intern Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 264,
+  "title": "DevOps Engineer",
+  "company": "Zen Systems",
+  "industry": "defence",
+  "location": "Hyderabad",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 42.5,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Zen Systems is a defence company hiring an intern DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 265,
+  "title": "DevOps Engineer",
+  "company": "Zen Tech",
+  "industry": "gambling",
+  "location": "Hyderabad",
+  "work_mode": "hybrid",
+  "seniority": "senior",
+  "salary_lpa": 14.5,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Zen Tech is a gambling company hiring a senior DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 266,
+  "title": "Data Scientist",
+  "company": "Lumen Systems",
+  "industry": "crypto",
+  "location": "Mumbai",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 37.1,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Lumen Systems is a crypto company hiring a senior Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 267,
+  "title": "DevOps Engineer",
+  "company": "Orbit Labs",
+  "industry": "fintech",
+  "location": "Pune",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 7.2,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Orbit Labs is a fintech company hiring a senior DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 268,
+  "title": "Frontend Developer",
+  "company": "Vertex Labs",
+  "industry": "crypto",
+  "location": "Mumbai",
+  "work_mode": "remote",
+  "seniority": "junior",
+  "salary_lpa": 29.8,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Vertex Labs is a crypto company hiring a junior Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 269,
+  "title": "Backend Developer",
+  "company": "Orbit Tech",
+  "industry": "crypto",
+  "location": "Bangalore",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 19.0,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Orbit Tech is a crypto company hiring a mid Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 270,
+  "title": "Data Analyst",
+  "company": "Apex Tech",
+  "industry": "ecommerce",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 22.0,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Apex Tech is an ecommerce company hiring an intern Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 271,
+  "title": "Machine Learning Engineer",
+  "company": "Lumen Systems",
+  "industry": "gambling",
+  "location": "Pune",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 15.1,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Lumen Systems is a gambling company hiring a senior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 272,
+  "title": "Product Manager",
+  "company": "Apex Works",
+  "industry": "gambling",
+  "location": "Mumbai",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 17.0,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Apex Works is a gambling company hiring a mid Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 273,
+  "title": "Backend Developer",
+  "company": "Kite Labs",
+  "industry": "healthtech",
+  "location": "Pune",
+  "work_mode": "onsite",
+  "seniority": "junior",
+  "salary_lpa": 23.6,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Kite Labs is a healthtech company hiring a junior Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 274,
+  "title": "Data Analyst",
+  "company": "Orbit Works",
+  "industry": "healthtech",
+  "location": "Mumbai",
+  "work_mode": "hybrid",
+  "seniority": "mid",
+  "salary_lpa": 44.9,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Orbit Works is a healthtech company hiring a mid Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 275,
+  "title": "Machine Learning Engineer",
+  "company": "Pixel Tech",
+  "industry": "healthtech",
+  "location": "Pune",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 38.1,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Pixel Tech is a healthtech company hiring a senior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 276,
+  "title": "Data Analyst",
+  "company": "Vertex Works",
+  "industry": "edtech",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 22.2,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Vertex Works is an edtech company hiring an intern Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 277,
+  "title": "Product Manager",
+  "company": "Apex Works",
+  "industry": "logistics",
+  "location": "Mumbai",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 41.4,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Apex Works is a logistics company hiring a mid Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 278,
+  "title": "Machine Learning Engineer",
+  "company": "Apex Systems",
+  "industry": "gambling",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "junior",
+  "salary_lpa": 33.2,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Apex Systems is a gambling company hiring a junior Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 279,
+  "title": "Machine Learning Engineer",
+  "company": "Blue Tech",
+  "industry": "healthtech",
+  "location": "Hyderabad",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 12.4,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Blue Tech is a healthtech company hiring an intern Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 280,
+  "title": "Frontend Developer",
+  "company": "Orbit Labs",
+  "industry": "ecommerce",
+  "location": "Bangalore",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 34.0,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Orbit Labs is an ecommerce company hiring a mid Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 281,
+  "title": "Backend Developer",
+  "company": "Quanta Works",
+  "industry": "fintech",
+  "location": "Mumbai",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 4.6,
+  "skills": [
+   "python",
+   "java",
+   "postgresql",
+   "apis"
+  ],
+  "description": "Quanta Works is a fintech company hiring a mid Backend Developer. Skills: python, java, postgresql, apis."
+ },
+ {
+  "id": 282,
+  "title": "Product Manager",
+  "company": "Pixel Systems",
+  "industry": "defence",
+  "location": "Pune",
+  "work_mode": "onsite",
+  "seniority": "junior",
+  "salary_lpa": 38.1,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Pixel Systems is a defence company hiring a junior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 283,
+  "title": "Data Analyst",
+  "company": "Quanta Labs",
+  "industry": "fintech",
+  "location": "Hyderabad",
+  "work_mode": "onsite",
+  "seniority": "junior",
+  "salary_lpa": 42.2,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Quanta Labs is a fintech company hiring a junior Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 284,
+  "title": "Frontend Developer",
+  "company": "Quanta Systems",
+  "industry": "healthtech",
+  "location": "Hyderabad",
+  "work_mode": "onsite",
+  "seniority": "intern",
+  "salary_lpa": 39.6,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Quanta Systems is a healthtech company hiring an intern Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 285,
+  "title": "Frontend Developer",
+  "company": "Zen Tech",
+  "industry": "fintech",
+  "location": "Mumbai",
+  "work_mode": "onsite",
+  "seniority": "mid",
+  "salary_lpa": 5.1,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Zen Tech is a fintech company hiring a mid Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 286,
+  "title": "Product Manager",
+  "company": "Nova Systems",
+  "industry": "logistics",
+  "location": "Bangalore",
+  "work_mode": "remote",
+  "seniority": "junior",
+  "salary_lpa": 29.4,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Nova Systems is a logistics company hiring a junior Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 287,
+  "title": "Machine Learning Engineer",
+  "company": "Pixel Labs",
+  "industry": "healthtech",
+  "location": "Bangalore",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 42.0,
+  "skills": [
+   "python",
+   "pytorch",
+   "llm",
+   "docker"
+  ],
+  "description": "Pixel Labs is a healthtech company hiring a mid Machine Learning Engineer. Skills: python, pytorch, llm, docker."
+ },
+ {
+  "id": 288,
+  "title": "DevOps Engineer",
+  "company": "Nova Tech",
+  "industry": "ecommerce",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "mid",
+  "salary_lpa": 32.8,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Nova Tech is an ecommerce company hiring a mid DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 289,
+  "title": "Data Scientist",
+  "company": "Apex Labs",
+  "industry": "crypto",
+  "location": "Hyderabad",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 23.1,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Apex Labs is a crypto company hiring an intern Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 290,
+  "title": "Frontend Developer",
+  "company": "Zen Labs",
+  "industry": "logistics",
+  "location": "Bangalore",
+  "work_mode": "hybrid",
+  "seniority": "mid",
+  "salary_lpa": 40.3,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Zen Labs is a logistics company hiring a mid Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 291,
+  "title": "Frontend Developer",
+  "company": "Apex Tech",
+  "industry": "ecommerce",
+  "location": "Mumbai",
+  "work_mode": "remote",
+  "seniority": "junior",
+  "salary_lpa": 42.9,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Apex Tech is an ecommerce company hiring a junior Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 292,
+  "title": "Data Scientist",
+  "company": "Blue Labs",
+  "industry": "adtech",
+  "location": "Mumbai",
+  "work_mode": "remote",
+  "seniority": "senior",
+  "salary_lpa": 35.9,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Blue Labs is an adtech company hiring a senior Data Scientist. Skills: python, statistics, machine learning, sql."
+ },
+ {
+  "id": 293,
+  "title": "Data Analyst",
+  "company": "Quanta Tech",
+  "industry": "adtech",
+  "location": "Delhi",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 37.4,
+  "skills": [
+   "sql",
+   "excel",
+   "tableau",
+   "python"
+  ],
+  "description": "Quanta Tech is an adtech company hiring a junior Data Analyst. Skills: sql, excel, tableau, python."
+ },
+ {
+  "id": 294,
+  "title": "Product Manager",
+  "company": "Quanta Systems",
+  "industry": "logistics",
+  "location": "Hyderabad",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 39.7,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Quanta Systems is a logistics company hiring an intern Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 295,
+  "title": "DevOps Engineer",
+  "company": "Zen Systems",
+  "industry": "fintech",
+  "location": "Bangalore",
+  "work_mode": "hybrid",
+  "seniority": "mid",
+  "salary_lpa": 21.8,
+  "skills": [
+   "aws",
+   "docker",
+   "kubernetes",
+   "linux"
+  ],
+  "description": "Zen Systems is a fintech company hiring a mid DevOps Engineer. Skills: aws, docker, kubernetes, linux."
+ },
+ {
+  "id": 296,
+  "title": "Frontend Developer",
+  "company": "Apex Tech",
+  "industry": "fintech",
+  "location": "Mumbai",
+  "work_mode": "hybrid",
+  "seniority": "junior",
+  "salary_lpa": 30.0,
+  "skills": [
+   "javascript",
+   "react",
+   "css",
+   "typescript"
+  ],
+  "description": "Apex Tech is a fintech company hiring a junior Frontend Developer. Skills: javascript, react, css, typescript."
+ },
+ {
+  "id": 297,
+  "title": "Product Manager",
+  "company": "Blue Works",
+  "industry": "fintech",
+  "location": "Delhi",
+  "work_mode": "hybrid",
+  "seniority": "intern",
+  "salary_lpa": 29.8,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Blue Works is a fintech company hiring an intern Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 298,
+  "title": "Product Manager",
+  "company": "Pixel Labs",
+  "industry": "fintech",
+  "location": "Delhi",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 21.8,
+  "skills": [
+   "roadmap",
+   "analytics",
+   "research",
+   "strategy"
+  ],
+  "description": "Pixel Labs is a fintech company hiring an intern Product Manager. Skills: roadmap, analytics, research, strategy."
+ },
+ {
+  "id": 299,
+  "title": "Data Scientist",
+  "company": "Pixel Works",
+  "industry": "gambling",
+  "location": "Pune",
+  "work_mode": "remote",
+  "seniority": "intern",
+  "salary_lpa": 6.5,
+  "skills": [
+   "python",
+   "statistics",
+   "machine learning",
+   "sql"
+  ],
+  "description": "Pixel Works is a gambling company hiring an intern Data Scientist. Skills: python, statistics, machine learning, sql."
+ }
+]
